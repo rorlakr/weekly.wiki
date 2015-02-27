@@ -1,1 +1,1 @@
-Welcome to the weekly wiki!
+주간뉴스 소스 페이지에 수정과 추가 해주세요
