@@ -1,5 +1,14 @@
 주간뉴스 소스 페이지에 수정과 추가 해주세요
 
+### 주간 뉴스 출처
+
+  * [RORLAB 주간 뉴스 채널](http://rorlab.slackarchive.io/weekly/)
+  * [이상한 모임 루비 채널](http://weirdmeetup.slackarchive.io/dev-ruby/)
+  * [루비 파이브](https://ruby5.codeschool.com/)
+  * [루비 위클리](http://rubyweekly.com/)
+
+### 지난 목록
+
   * [[주간뉴스 49호 (2016년 5월 15일)]]
   * [[주간뉴스 48호 (2016년 5월 8일)]]
   * [[주간뉴스 47호 (2016년 5월 1일)]]
